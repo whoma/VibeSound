@@ -1,0 +1,27 @@
+.history {
+  margin-top: 2rem;
+  text-align: left;
+  max-height: 150px;
+  overflow-y: auto;
+  scrollbar-width: thin;
+  scrollbar-color: #333 transparent;
+}
+
+.history h3 {
+  font-size: 0.8rem;
+  color: #555;
+  margin-bottom: 0.5rem;
+}
+
+.history-item {
+  font-size: 0.75rem;
+  color: #666;
+  padding: 0.3rem 0;
+  border-bottom: 1px solid #1a1a2e;
+  animation: slide-in 0.3s ease;
+}
+
+@keyframes slide-in {
+  from { transform: translateX(-20px); opacity: 0; }
+  to { transform: translateX(0); opacity: 1; }
+}
